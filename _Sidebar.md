@@ -1,7 +1,6 @@
 ## Core
 - [Connect-OPNsense](Connect-OPNsense)
 - [Disconnect-OPNsense](Disconnect-OPNsense)
-- [Invoke-OPNsenseCommand](Invoke-OPNsenseCommand)
 
 ##  Firmware
 - [Get-OPNsense](Get-OPNsense)
