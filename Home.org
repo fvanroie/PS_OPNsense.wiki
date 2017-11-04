@@ -3,8 +3,8 @@ Welcome to the PS_OPNsense wiki!
 Here is a list of all the PowerShell Commands in this module:
 
 ** Core
-- Connect-OPNsense
-- Disconnect-OPNsense
+- [[Connect-OPNsense][Connect-OPNsense]]
+- [[Disconnect-OPNsense][Disconnect-OPNsense]]
 
 ** Firmware
 - Get-OPNsense
