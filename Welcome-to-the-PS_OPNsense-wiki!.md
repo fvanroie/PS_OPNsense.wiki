@@ -1,5 +1,3 @@
-## Welcome to the PS_OPNsense wiki!
-
 Here you will find the documentation for this PowerShell Module for the OPNsense REST api.
 
 Use the navigation bar on the right to display the help pages about the PowerShell cmdlets in this module.
