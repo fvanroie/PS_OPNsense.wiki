@@ -1,4 +1,3 @@
-<h1 style="text-align: center;"><strong>Connect-OPNsense</strong></h1>
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Connects to an OPNsense server using the REST api.</p>
 <h2><strong>Syntax</strong></h2>
