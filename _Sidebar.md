@@ -17,6 +17,13 @@
 - [Remove&#8209;OPNsensePackage](Remove‐OPNsensePackage)  
 - [Get&#8209;OPNsensePlugin](Get‐OPNsensePlugin)
 
+##  Services
+- [Get&#8209;OPNsenseService](Get‐OPNsenseService)  
+- [Start&#8209;OPNsenseService](Start‐OPNsenseService)  
+- [Update&#8209;OPNsenseService](Update‐OPNsenseService)  
+- [Restart&#8209;OPNsenseService](Restart‐OPNsenseService)  
+- [Stop&#8209;OPNsenseService](Stop‐OPNsenseService)
+
 ##  Cron
 - [Get&#8209;OPNsenseCronJob](Get‐OPNsenseCronJob)  
 - [Set&#8209;OPNsenseCronJob](Set‐OPNsenseCronJob)  
@@ -38,17 +45,10 @@
 - [New&#8209;OPNsenseCaptivePortalTemplate](New‐OPNsenseCaptivePortalTemplate)  
 - [Get&#8209;OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
 
-##  Services
-- [Get&#8209;OPNsenseService](Get‐OPNsenseService)  
-- [Start&#8209;OPNsenseService](Start‐OPNsenseService)  
-- [Update&#8209;OPNsenseService](Update‐OPNsenseService)  
-- [Restart&#8209;OPNsenseService](Restart‐OPNsenseService)  
-- [Stop&#8209;OPNsenseService](Stop‐OPNsenseService)
-
 ##  Diagnostics
-- [Get&#8209;OPNsenseRoute](Get‐OPNsenseRoute)  
-- [Get&#8209;OPNsenseArp](Get‐OPNsenseArp)  
-- [Clear&#8209;OPNsenseArp](Clear‐OPNsenseArp)  
-- [Get&#8209;OPNsenseInterface](Get‐OPNsenseInterface)  
-- [Get&#8209;OPNsenseResource](Get‐OPNsenseResource)  
-- [Get&#8209;OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
+- [Get&#8209;OPNsenseRoute](Diagnostics/Get‐OPNsenseRoute)  
+- [Get&#8209;OPNsenseArp](Diagnostics/Get‐OPNsenseArp)  
+- [Clear&#8209;OPNsenseArp](Diagnostics/Clear‐OPNsenseArp)  
+- [Get&#8209;OPNsenseInterface](Diagnostics/Get‐OPNsenseInterface)  
+- [Get&#8209;OPNsenseResource](Diagnostics/Get‐OPNsenseResource)  
+- [Get&#8209;OPNsenseSystemHealth](Diagnostics/Get‐OPNsenseSystemHealth)
