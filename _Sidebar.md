@@ -36,3 +36,8 @@
 - [New-OPNsenseCaptivePortalZone](New‐OPNsenseCaptivePortalZone)
 - [New-OPNsenseCaptivePortalTemplate](New‐OPNsenseCaptivePortalTemplate)
 - [Get-OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
+
+##  Diagnostics
+- [Get-OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
+- [Get-OPNsenseInterface](Get‐OPNsenseInterface)
+- [Get-OPNsenseResource](Get‐OPNsenseResource)
