@@ -1,54 +1,54 @@
 ## Core
-[Connect-OPNsense](Connect‐OPNsense)  
-[Disconnect-OPNsense](Disconnect‐OPNsense)
+[Connect&#8209;OPNsense](Connect‐OPNsense)  
+[Disconnect&#8209;OPNsense](Disconnect‐OPNsense)
 
 ##  Firmware
-[Get-OPNsense](Get‐OPNsense)  
-[Update-OPNsense](Update‐OPNsense)  
-[Restart-OPNsense](Restart‐OPNsense)  
-[Stop-OPNsense](Stop‐OPNsense)  
-[Invoke-OPNsenseAudit](Invoke‐OPNsenseAudit)
+[Get&#8209;OPNsense](Get‐OPNsense)  
+[Update&#8209;OPNsense](Update‐OPNsense)  
+[Restart&#8209;OPNsense](Restart‐OPNsense)  
+[Stop&#8209;OPNsense](Stop‐OPNsense)  
+[Invoke&#8209;OPNsenseAudit](Invoke‐OPNsenseAudit)
 
 ##  Packages
-[Get-OPNsensePackage](Get‐OPNsensePackage)  
-[Lock-OPNsensePackage](Lock‐OPNsensePackage)  
-[Unlock-OPNsensePackage](Unlock‐OPNsensePackage)  
-[Install-OPNsensePackage](Install‐OPNsensePackage)  
-[Remove-OPNsensePackage](Remove‐OPNsensePackage)  
-[Get-OPNsensePlugin](Get‐OPNsensePlugin)
+[Get&#8209;OPNsensePackage](Get‐OPNsensePackage)  
+[Lock&#8209;OPNsensePackage](Lock‐OPNsensePackage)  
+[Unlock&#8209;OPNsensePackage](Unlock‐OPNsensePackage)  
+[Install&#8209;OPNsensePackage](Install‐OPNsensePackage)  
+[Remove&#8209;OPNsensePackage](Remove‐OPNsensePackage)  
+[Get&#8209;OPNsensePlugin](Get‐OPNsensePlugin)
 
 ##  Cron
-[Get-OPNsenseCronJob](Get‐OPNsenseCronJob)  
-[Set-OPNsenseCronJob](Set‐OPNsenseCronJob)  
-[New-OPNsenseCronJob](New‐OPNsenseCronJob)  
-[Enable-OPNsenseCronJob](Enable‐OPNsenseCronJob)  
-[Disable-OPNsenseCronJob](Disable‐OPNsenseCronJob)
+[Get&#8209;OPNsenseCronJob](Get‐OPNsenseCronJob)  
+[Set&#8209;OPNsenseCronJob](Set‐OPNsenseCronJob)  
+[New&#8209;OPNsenseCronJob](New‐OPNsenseCronJob)  
+[Enable&#8209;OPNsenseCronJob](Enable‐OPNsenseCronJob)  
+[Disable&#8209;OPNsenseCronJob](Disable‐OPNsenseCronJob)
 
 ## IDS
-[Get-OPNsenseIdsUserRule](Get‐OPNsenseIdsUserRule)  
-[Set-OPNsenseIdsUserRule](Set‐OPNsenseIdsUserRule)  
-[New-OPNsenseIdsUserRule](New‐OPNsenseIdsUserRule)  
-[Get-OPNsenseIdsAlert](Get‐OPNsenseIdsAlert)
+[Get&#8209;OPNsenseIdsUserRule](Get‐OPNsenseIdsUserRule)  
+[Set&#8209;OPNsenseIdsUserRule](Set‐OPNsenseIdsUserRule)  
+[New&#8209;OPNsenseIdsUserRule](New‐OPNsenseIdsUserRule)  
+[Get&#8209;OPNsenseIdsAlert](Get‐OPNsenseIdsAlert)
 
 ##  Proxy
-[New-OPNsenseProxyRemoteBlacklist](New‐OPNsenseProxyRemoteBlacklist)
+[New&#8209;OPNsenseProxyRemoteBlacklist](New‐OPNsenseProxyRemoteBlacklist)
 
 ##  CaptivePortal
-[New-OPNsenseCaptivePortalZone](New‐OPNsenseCaptivePortalZone)  
-[New-OPNsenseCaptivePortalTemplate](New‐OPNsenseCaptivePortalTemplate)  
-[Get-OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
+[New&#8209;OPNsenseCaptivePortalZone](New‐OPNsenseCaptivePortalZone)  
+[New&#8209;OPNsenseCaptivePortalTemplate](New‐OPNsenseCaptivePortalTemplate)  
+[Get&#8209;OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
 
 ##  Services
-[Get-OPNsenseService](Get‐OPNsenseService)  
-[Start-OPNsenseService](Start‐OPNsenseService)  
-[Update-OPNsenseService](Update‐PNsenseService)  
-[Restart-OPNsenseService](Restart‐OPNsenseService)  
-[Stop-OPNsenseService](Stop‐OPNsenseService)
+[Get&#8209;OPNsenseService](Get‐OPNsenseService)  
+[Start&#8209;OPNsenseService](Start‐OPNsenseService)  
+[Update&#8209;OPNsenseService](Update‐PNsenseService)  
+[Restart&#8209;OPNsenseService](Restart‐OPNsenseService)  
+[Stop&#8209;OPNsenseService](Stop‐OPNsenseService)
 
 ##  Diagnostics
-[Get-OPNsenseRoute](Get‐OPNsenseRoute)  
-[Get-OPNsenseArp](Get‐OPNsenseArp)  
-[Clear-OPNsenseArp](Clear‐OPNsenseArp)  
-[Get-OPNsenseInterface](Get‐OPNsenseInterface)  
-[Get-OPNsenseResource](Get‐OPNsenseResource)  
-[Get-OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
+[Get&#8209;OPNsenseRoute](Get‐OPNsenseRoute)  
+[Get&#8209;OPNsenseArp](Get‐OPNsenseArp)  
+[Clear&#8209;OPNsenseArp](Clear‐OPNsenseArp)  
+[Get&#8209;OPNsenseInterface](Get‐OPNsenseInterface)  
+[Get&#8209;OPNsenseResource](Get‐OPNsenseResource)  
+[Get&#8209;OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
