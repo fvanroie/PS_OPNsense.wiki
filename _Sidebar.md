@@ -46,9 +46,9 @@
 - [Get&#8209;OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
 
 ##  Diagnostics
-- [Get&#8209;OPNsenseRoute](Diagnostics/Get‐OPNsenseRoute)  
-- [Get&#8209;OPNsenseArp](Diagnostics/Get‐OPNsenseArp)  
-- [Clear&#8209;OPNsenseArp](Diagnostics/Clear‐OPNsenseArp)  
-- [Get&#8209;OPNsenseInterface](Diagnostics/Get‐OPNsenseInterface)  
-- [Get&#8209;OPNsenseResource](Diagnostics/Get‐OPNsenseResource)  
-- [Get&#8209;OPNsenseSystemHealth](Diagnostics/Get‐OPNsenseSystemHealth)
+- [Get&#8209;OPNsenseRoute](Get‐OPNsenseRoute)  
+- [Get&#8209;OPNsenseArp](Get‐OPNsenseArp)  
+- [Clear&#8209;OPNsenseArp](Clear‐OPNsenseArp)  
+- [Get&#8209;OPNsenseInterface](Get‐OPNsenseInterface)  
+- [Get&#8209;OPNsenseResource](Get‐OPNsenseResource)  
+- [Get&#8209;OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
