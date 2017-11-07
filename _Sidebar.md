@@ -38,6 +38,8 @@
 - [Get-OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
 
 ##  Diagnostics
-- [Get-OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
+- [Get-OPNsenseRoute](Get‐OPNsenseRoute)
+- [Get-OPNsenseArp](Get‐OPNsenseArp)
 - [Get-OPNsenseInterface](Get‐OPNsenseInterface)
 - [Get-OPNsenseResource](Get‐OPNsenseResource)
+- [Get-OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
