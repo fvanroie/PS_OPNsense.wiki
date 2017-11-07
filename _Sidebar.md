@@ -37,9 +37,17 @@
 - [New-OPNsenseCaptivePortalTemplate](New‐OPNsenseCaptivePortalTemplate)
 - [Get-OPNsenseCaptivePortal](Get‐OPNsenseCaptivePortal)
 
+##  Services
+- [Get-OPNsenseService](Get‐OPNsenseService)
+- [Start-OPNsenseService](Start‐OPNsenseService)
+- [Update-OPNsenseService](Update‐PNsenseService)
+- [Restart-OPNsenseService](Restart‐OPNsenseService)
+- [Stop-OPNsenseService](Stop‐OPNsenseService)
+
 ##  Diagnostics
 - [Get-OPNsenseRoute](Get‐OPNsenseRoute)
 - [Get-OPNsenseArp](Get‐OPNsenseArp)
+- [Clear-OPNsenseArp](Clear‐OPNsenseArp)
 - [Get-OPNsenseInterface](Get‐OPNsenseInterface)
 - [Get-OPNsenseResource](Get‐OPNsenseResource)
 - [Get-OPNsenseSystemHealth](Get‐OPNsenseSystemHealth)
