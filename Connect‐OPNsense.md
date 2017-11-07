@@ -2,9 +2,11 @@
 <h2><strong>Synopsis</strong></h2>
 <p style="margin-left: 40px;">Connect to an OPNsense server using the REST api</p>
 <h2><strong>Syntax</strong></h2>
+
 ```powershell
 Connect-OPNsense [[-Url] &lt;String&gt;] [[-Key] &lt;String&gt;] [[-Secret] &lt;String&gt;] [-AcceptCertificate] [&lt;CommonParameters&gt;]
 ```
+
 <h2><strong>Description</strong></h2>
 <p style="margin-left: 40px;">The Connect-OPNsense cmdlet will try to connect to an OPNsense server REST api. You need to specify the Key and Secret obtained when enabling the REST api.<br />
 <br />
