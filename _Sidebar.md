@@ -1,12 +1,12 @@
 ## Core
-[Connect-OPNsense](Connect‐OPNsense)
+[Connect-OPNsense](Connect‐OPNsense)  
 [Disconnect-OPNsense](Disconnect‐OPNsense)
 
 ##  Firmware
-[Get-OPNsense](Get‐OPNsense)
-[Update-OPNsense](Update‐OPNsense)
-[Restart-OPNsense](Restart‐OPNsense)
-[Stop-OPNsense](Stop‐OPNsense)
+[Get-OPNsense](Get‐OPNsense)  
+[Update-OPNsense](Update‐OPNsense)  
+[Restart-OPNsense](Restart‐OPNsense)  
+[Stop-OPNsense](Stop‐OPNsense)  
 [Invoke-OPNsenseAudit](Invoke‐OPNsenseAudit)
 
 ##  Packages
