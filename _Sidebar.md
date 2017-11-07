@@ -41,7 +41,7 @@
 ##  Services
 - [Get&#8209;OPNsenseService](Get‐OPNsenseService)  
 - [Start&#8209;OPNsenseService](Start‐OPNsenseService)  
-- [Update&#8209;OPNsenseService](Update‐PNsenseService)  
+- [Update&#8209;OPNsenseService](Update‐OPNsenseService)  
 - [Restart&#8209;OPNsenseService](Restart‐OPNsenseService)  
 - [Stop&#8209;OPNsenseService](Stop‐OPNsenseService)
 
