@@ -4,7 +4,7 @@
 <h2><strong>Syntax</strong></h2>
 
 ```powershell
-Connect-OPNsense [[-Url] &lt;String&gt;] [[-Key] &lt;String&gt;] [[-Secret] &lt;String&gt;] [-AcceptCertificate] [&lt;CommonParameters&gt;]
+Connect-OPNsense [[-Url] <String>] [[-Key] <String>] [[-Secret] <String>] [-AcceptCertificate] [<CommonParameters>]
 ```
 
 <h2><strong>Description</strong></h2>
