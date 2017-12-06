@@ -1,5 +1,6 @@
 ## Core
 [Connect&#8209;OPNsense](Connect‐OPNsense)  , [Disconnect&#8209;OPNsense](Disconnect‐OPNsense)
+[Enable&#8209;OPNsense](Enable‐OPNsense)  , [Disable&#8209;OPNsense](Disable‐OPNsense)
 
 ## Firmware
 [Get&#8209;OPNsense](Get‐OPNsense)  , [Update&#8209;OPNsense](Update‐OPNsense)  , [Restart&#8209;OPNsense](Restart‐OPNsense)  , [Stop&#8209;OPNsense](Stop‐OPNsense)  , [Invoke&#8209;OPNsenseAudit](Invoke‐OPNsenseAudit)
