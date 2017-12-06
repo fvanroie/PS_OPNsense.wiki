@@ -1,5 +1,5 @@
 ## Core
-[Connect&#8209;OPNsense](Connect‐OPNsense)  , [Disconnect&#8209;OPNsense](Disconnect‐OPNsense)
+[Connect&#8209;OPNsense](Connect‐OPNsense)  , [Disconnect&#8209;OPNsense](Disconnect‐OPNsense)  ,
 [Enable&#8209;OPNsense](Enable‐OPNsense)  , [Disable&#8209;OPNsense](Disable‐OPNsense)
 
 ## Firmware
