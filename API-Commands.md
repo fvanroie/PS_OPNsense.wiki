@@ -1,4 +1,4 @@
-| Src Folder | Module | Controller | Command | Parameters |
+| Plugin Src | Module | Controller | Command | Parameters |
 |--------|--------|--------|--------|--------|
 |benchmarks/iperf|iperf|Instance|query|() {|
 |benchmarks/iperf|iperf|Instance|set|() {|
