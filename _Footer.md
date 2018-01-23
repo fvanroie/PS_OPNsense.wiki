@@ -1,1 +1,1 @@
-PS_OPNsense PowerShell Module - Copyright (c) 2017 fvanroie
+PS_OPNsense PowerShell Module - Copyright (c) 2018 fvanroie
