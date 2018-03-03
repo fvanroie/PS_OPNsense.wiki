@@ -3,7 +3,7 @@ Download the libicu57 dependancy:
 wget http://security.ubuntu.com/ubuntu/pool/main/i/icu/libicu57_57.1-6ubuntu0.2_amd64.deb
 ```
 
-Download the Debian package powershell_6.0.1-1.ubuntu.17.04_amd64.deb from the releases page onto the Ubuntu machine.
+Download the Debian package powershell_6.0.1-1.ubuntu.17.04_amd64.deb from the [releases page](https://github.com/PowerShell/PowerShell/releases/tag/v6.0.1) onto the Ubuntu machine.
 ```bash
 wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.1/powershell_6.0.1-1.ubuntu.17.04_amd64.deb
 ```
