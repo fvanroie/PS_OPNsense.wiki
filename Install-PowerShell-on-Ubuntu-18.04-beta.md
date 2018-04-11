@@ -11,7 +11,7 @@ wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.1/powershel
 Install both packages in this order:
 ```bash
 sudo apt install -f ./libicu57_57.1-6ubuntu0.3_amd64.deb
-sudo apt install -f ./powershell_6.0.0-1.ubuntu.17.04_amd64.deb
+sudo apt install -f ./powershell_6.0.1-1.ubuntu.17.04_amd64.deb
 ```
 Run the pwsh command to start PowerShell Core on Linux:
 ```powershell
