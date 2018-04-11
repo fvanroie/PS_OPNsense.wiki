@@ -23,7 +23,7 @@ Name                           Value
 PSVersion                      6.0.0
 PSEdition                      Core
 GitCommitId                    v6.0.0
-OS                             Linux 4.15.0-10-generic #11-Ubuntu SMP
+OS                             Linux 4.15.0-13-generic #14-Ubuntu SMP Sat Mar 17 13:44:27 UTC 2018
 Platform                       Unix
 PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
 PSRemotingProtocolVersion      2.3
