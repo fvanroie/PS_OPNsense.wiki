@@ -15,17 +15,17 @@ wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.2/powershel
 
 ### 3. Extract the PowerShell package to a folder:
 ```
-dpkg-deb -R powershell_6.0.1-2.ubuntu.17.04_amd64.deb pwsh-patched
+dpkg-deb --raw-extract powershell_6.0.1-2.ubuntu.17.04_amd64.deb pwsh-patched
 ```
 
 ### 4. change the dependency to libcurl4
 ```
-sed -i 's/curl3/curl4/g' pwsh-patched/DEBIAN/control
+sed --in-place 's/curl3/curl4/g' pwsh-patched/DEBIAN/control
 ```
 
 ### 5. Re-Package the PowerShell package:
 ```
-dpkg-deb -b pwsh-patched pwsh-patched.deb
+dpkg-deb --build pwsh-patched powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 ```
 
 ### 6. Install both packages in this order:
