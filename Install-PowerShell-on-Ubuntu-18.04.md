@@ -8,6 +8,8 @@ cd /tmp
 wget http://security.ubuntu.com/ubuntu/pool/main/i/icu/libicu57_57.1-6ubuntu0.3_amd64.deb
 ```
 
+
+
 ### 2. Download the latest Debian package
 
 Get powershell_6.0.2-1.ubuntu.17.04_amd64.deb from the [releases page](https://github.com/PowerShell/PowerShell/releases/tag/v6.0.1) onto the Ubuntu machine.
@@ -15,25 +17,35 @@ Get powershell_6.0.2-1.ubuntu.17.04_amd64.deb from the [releases page](https://g
 wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.2/powershell_6.0.2-1.ubuntu.17.04_amd64.deb
 ```
 
+
+
 ### 3. Extract the PowerShell package to a folder:
 ```
 dpkg-deb --raw-extract powershell_6.0.1-2.ubuntu.17.04_amd64.deb pwsh-patched
 ```
+
+
 
 ### 4. change the dependency to libcurl4
 ```
 sed --in-place 's/curl3/curl4/g' pwsh-patched/DEBIAN/control
 ```
 
+
+
 ### 5. Re-Package the PowerShell package:
 ```
 dpkg-deb --build pwsh-patched powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 ```
 
+
+
 ### 6. Install both packages in this order:
 ```
 sudo apt install -fy ./libicu57_57.1-6ubuntu0.3_amd64.deb ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 ```
+
+
 
 ### 7. Run the pwsh command to start PowerShell Core on Linux:
 ```powershell
@@ -52,6 +64,8 @@ PSRemotingProtocolVersion      2.3
 SerializationVersion           1.1.0.1
 WSManStackVersion              3.0
 ```
+
+
 
 ### Acknowledgements:
 
