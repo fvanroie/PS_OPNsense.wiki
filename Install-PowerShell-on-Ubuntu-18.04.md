@@ -42,7 +42,8 @@ dpkg-deb --build pwsh-patched powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 
 ### 6. Install both packages in this order:
 ```
-sudo apt install -fy ./libicu57_57.1-6ubuntu0.3_amd64.deb ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
+sudo apt install -f ./libicu57_57.1-6ubuntu0.3_amd64.deb
+sudo apt install -f ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 ```
 
 
