@@ -21,7 +21,7 @@ wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.2/powershel
 
 ### 3. Extract the PowerShell package to a folder:
 ```
-dpkg-deb --raw-extract powershell_6.0.1-2.ubuntu.17.04_amd64.deb pwsh-patched
+dpkg-deb --raw-extract powershell_6.0.2-1.ubuntu.17.04_amd64.deb pwsh-patched
 ```
 
 
@@ -48,7 +48,7 @@ sudo apt install -f ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 
 
 
-### 7. Run the pwsh command to start PowerShell Core on Linux:
+### 7. Run the `pwsh` command to start PowerShell Core on Linux:
 ```powershell
 pwsh
 PS /home/user> $PSVersionTable
