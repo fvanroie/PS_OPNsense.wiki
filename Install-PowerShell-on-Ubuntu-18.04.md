@@ -1,4 +1,6 @@
-Until Microsoft releases a PowerShell package for the newly released Ubuntu 18.04 LTS, there are a few step you need to take in order to get PowerShell installed on Ubuntu 18.04. Instead of downgrading to curl3, there's now a better way that lets you keep `libcurl4`:
+Until Microsoft releases a PowerShell package for the newly released Ubuntu 18.04 LTS, there are a few step you need to take in order to get PowerShell installed on Ubuntu 18.04.
+
+Instead of downgrading to curl3, there's now a better way that lets you keep `libcurl4`:
 
 ### 1. Download the libicu57 dependency:
 ```bash
