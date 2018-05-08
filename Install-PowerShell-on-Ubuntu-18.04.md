@@ -55,15 +55,16 @@ PS /home/user> $PSVersionTable
 
 Name                           Value
 ----                           -----
-PSVersion                      6.0.0
+PSVersion                      6.0.2
 PSEdition                      Core
-GitCommitId                    v6.0.0
-OS                             Linux 4.15.0-13-generic #14-Ubuntu SMP Sat Mar 17 2018
+GitCommitId                    v6.0.2
+OS                             Linux 4.15.0-15-generic #16-Ubuntu SMP Wed Apr 4 2018
 Platform                       Unix
 PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
 PSRemotingProtocolVersion      2.3
 SerializationVersion           1.1.0.1
 WSManStackVersion              3.0
+
 ```
 
 
