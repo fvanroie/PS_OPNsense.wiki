@@ -18,7 +18,7 @@ wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.2/powershel
 dpkg-deb -R powershell_6.0.1-2.ubuntu.17.04_amd64.deb pwsh-patched
 ```
 
-### 4. change the dependencies to libcurl4
+### 4. change the dependency to libcurl4
 ```
 sed -i 's/curl3/curl4/g' pwsh-patched/DEBIAN/control
 ```
