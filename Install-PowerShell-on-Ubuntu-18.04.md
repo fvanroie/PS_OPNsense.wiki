@@ -53,4 +53,6 @@ SerializationVersion           1.1.0.1
 WSManStackVersion              3.0
 ```
 
+Solution to retain curl4 instead of curl3 downgrade provided by [tohuw](https://github.com/fvanroie/PS_OPNsense/issues/2).
+
 Kudos to [Tim De Pauw](https://launchpad.net/~timdepauw) for [figuring out this exact libcurl3 dependency problem for another package](https://bugs.launchpad.net/ubuntu/+source/curl/+bug/1754294/comments/25), and @borgdylan for [suggesting this same fix for dotnet](https://github.com/dotnet/core-setup/issues/3875#issuecomment-383187576)
