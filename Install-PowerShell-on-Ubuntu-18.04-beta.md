@@ -51,7 +51,7 @@ sudo apt install -f ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
 ### 7. Run the `pwsh` command to start PowerShell Core on Linux:
 ```powershell
 pwsh
-PS /home/user> $PSVersionTable
+PS /tmp> $PSVersionTable
 
 Name                           Value
 ----                           -----
