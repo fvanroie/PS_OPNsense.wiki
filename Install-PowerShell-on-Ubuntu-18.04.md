@@ -1,0 +1,56 @@
+Instead of downgrading to curl3, here's a better way that lets you keep `libcurl4`:
+
+1. Download the libicu57 dependancy:
+```bash
+cd /tmp
+wget http://security.ubuntu.com/ubuntu/pool/main/i/icu/libicu57_57.1-6ubuntu0.3_amd64.deb
+```
+
+2. Download the latest Debian package powershell_6.0.2-1.ubuntu.17.04_amd64.deb from the [releases page](https://github.com/PowerShell/PowerShell/releases/tag/v6.0.1) onto the Ubuntu machine.
+```bash
+wget https://github.com/PowerShell/PowerShell/releases/download/v6.0.2/powershell_6.0.2-1.ubuntu.17.04_amd64.deb
+```
+
+3. Extract the PowerShell package to a folder:
+```
+dpkg-deb -R powershell_6.0.1-2.ubuntu.17.04_amd64.deb pwsh-patched
+```
+
+4. change the dependencies to libcurl4
+```
+sudo apt install -y rpl
+rpl libcurl3 libcurl4 pwsh-patched/DEBIAN/control
+```
+
+5. Re-Package the PowerShell package:
+```
+dpkg-deb -b pwsh-patched pwsh-patched.deb
+```
+
+5. Install both packages in this order:
+```
+sudo apt install -fy ./libicu57_57.1-6ubuntu0.3_amd64.deb ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
+```
+6. Install both packages in this order:
+```bash
+sudo apt install -f ./libicu57_57.1-6ubuntu0.3_amd64.deb ./powershell-patched_6.0.2-1.ubuntu.18.04_amd64.deb
+```
+Run the pwsh command to start PowerShell Core on Linux:
+```powershell
+pwsh
+PS /home/user> $PSVersionTable
+
+Name                           Value
+----                           -----
+PSVersion                      6.0.0
+PSEdition                      Core
+GitCommitId                    v6.0.0
+OS                             Linux 4.15.0-13-generic #14-Ubuntu SMP Sat Mar 17 2018
+Platform                       Unix
+PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
+PSRemotingProtocolVersion      2.3
+SerializationVersion           1.1.0.1
+WSManStackVersion              3.0
+```
+
+Kudos to [Tim De Pauw](https://launchpad.net/~timdepauw) for [figuring out this exact libcurl3 dependency problem for another package](https://bugs.launchpad.net/ubuntu/+source/curl/+bug/1754294/comments/25), and @borgdylan for [suggesting this same fix for dotnet](https://github.com/dotnet/core-setup/issues/3875#issuecomment-383187576)
