@@ -26,7 +26,7 @@ dpkg-deb --raw-extract powershell_6.0.2-1.ubuntu.17.04_amd64.deb pwsh-patched
 
 
 
-#### 4. change the dependency to libcurl4
+#### 4. Change the dependency to libcurl4
 ```
 sed --in-place 's/curl3/curl4/g' pwsh-patched/DEBIAN/control
 ```
