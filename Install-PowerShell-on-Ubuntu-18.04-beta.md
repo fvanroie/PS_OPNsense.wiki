@@ -1,4 +1,4 @@
-**Note: Microsoft has released [preview_6.1.0-preview.3-1.ubuntu.18.04_amd64.deb](https://github.com/PowerShell/PowerShell/tags) powershell- for Ubuntu 18.04**
+**Note: Microsoft has released [powershell-preview_6.1.0-preview.3-1.ubuntu.18.04_amd64.deb](https://github.com/PowerShell/PowerShell/tags) for Ubuntu 18.04**
 
 These steps let you install previous PowerShell 6.0.x packages on Ubuntu 18.04.
 
