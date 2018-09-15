@@ -1,4 +1,4 @@
-**Note: Microsoft has released [powershell-preview_6.1.0-preview.4-1.ubuntu.18.04_amd64.deb](https://github.com/PowerShell/PowerShell/tags) for Ubuntu 18.04**
+**Note: Microsoft has released [powershell_6.1.0-1.ubuntu.18.04_amd64.deb](https://github.com/PowerShell/PowerShell/tags) for Ubuntu 18.04**
 
 The steps below let you install previous PowerShell 6.0.x packages on Ubuntu 18.04.
 Instead of downgrading to `libcurl3`, this procedure lets you keep `libcurl4`:
